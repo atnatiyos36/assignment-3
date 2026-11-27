@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Starbucks</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-white" style="font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;">
+    <style>
+      .navbar-nav .nav-link {
+        font-size: 0.85rem;
+        letter-spacing: 1.5px;
+        color: #000;
+      }
+      .navbar-nav .nav-link:hover {
+        color: #006241;
+      }
+    </style>
+
+    <!-- NAVBAR (Screenshot 3) -->
+   <nav class="navbar navbar-expand-lg bg-white border-bottom starbucks-nav py-3">
+  <div class="container-fluid px-lg-5">
+    
+    <!-- Brand Logo -->
+    <a class="navbar-brand me-4" href="#">
+  <img src="https://www.starbucks.com/assets/icons/siren.svg" alt="Starbucks Logo" width="50" height="50" class="d-inline-block align-text-top object-fit-contain">
+</a>
+
+    <!-- Mobile Hamburger Button -->
+    <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Collapsible Content -->
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      
+      <!-- Left Primary Links -->
+      <ul class="navbar-nav me-auto mb-3 mb-lg-0 gap-lg-3">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Menu</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Rewards</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Gift Cards</a>
+        </li>
+      </ul>
+
+      <!-- Right Utility & Action Buttons -->
+      <div class="d-flex flex-column flex-lg-row align-items-lg-center gap-3">
+        
+        <!-- Find a Store Link -->
+        <a href="#" class="store-link text-decoration-none d-flex align-items-center me-lg-3">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="me-2" viewBox="0 0 16 16">
+            <path d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10m0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6"/>
+          </svg>
+          Find a store
+        </a>
+
+        <!-- Pill Buttons -->
+        <div class="d-flex gap-2">
+          <a href="#" class="btn btn-outline-dark rounded-pill fw-semibold px-3 py-1">Sign in</a>
+          <a href="#" class="btn btn-dark rounded-pill fw-semibold px-3 py-1">Join now</a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</nav>
+
+    <!-- TOP GREEN BAR (Screenshot 3) -->
+    <div class="container-fluid py-4 mb-4 text-center" style="background-color: #006241;">
+      <div class="d-flex flex-column flex-sm-row justify-content-center align-items-center gap-3">
+        <span class="text-white fw-bold fs-5">It's a great day for coffee</span>
+        <a
+          href="#"
+          class="btn text-white rounded-pill px-4 py-2 fw-semibold border border-white"
+          style="background-color: #006241;"
+        >
+          Start an order
+        </a>
+      </div>
+    </div>
+
+    <!-- SECTION 1: Holiday flavors are in town! (Screenshot 3) -->
+    <div class="container-fluid py-5 px-0 mb-4" style="background-color: #f1f0ec;">
+      <div class="row g-0 align-items-center">
+        <div class="col-md-6">
+          <img
+            src="https://cloudassets.starbucks.com/is/image/sbuxcorp/HomepageHolidayQuadUS-1"
+            alt="Starbucks Holiday Drinks"
+            class="img-fluid w-100"
+          />
+        </div>
+        <div class="col-md-6 text-center px-4 py-5" style="color: #006241;">
+          <h2 class="fw-bold display-6 mb-3">
+            Holiday flavors are in town!
+          </h2>
+          <p class="fs-4 mx-auto mb-4" style="max-width: 440px; line-height: 1.5;">
+            Treat yourself to classic flavors like peppermint and caramel brulée
+            or discover a new favorite like indulgent tiramisu.
+          </p>
+          <a
+            href="#"
+            class="btn rounded-pill px-4 py-2 fw-semibold"
+            style="color: #006241; border: 1.5px solid #006241;"
+          >
+            See the holiday menu
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 2: The Cranberry Bliss Bar Tray (Screenshot 2 Top) -->
+    <div class="container-fluid py-5 px-0 mb-4" style="background-color: #006241;">
+      <div class="row g-0 align-items-center">
+        <div class="col-md-6 text-center px-4 py-5" style="color: #ffffff;">
+          <h2 class="fw-bold display-6 mb-3">
+            The Cranberry Bliss® Bar<br />Tray
+          </h2>
+          <p class="fs-4 mx-auto mb-4" style="max-width: 440px; line-height: 1.5;">
+            Share the joy of a Cranberry Bliss® Bar moment with a tray of six delectable blondie cakes layered with cranberries and cream-cheese icing with orange.
+          </p>
+          <a
+            href="#"
+            class="btn bg-white rounded-pill px-4 py-2 fw-semibold"
+            style="color: #006241;"
+          >
+            Order now
+          </a>
+        </div>
+        <div class="col-md-6">
+          <img
+            src="https://cloudassets.starbucks.com/is/image/sbuxcorp/002_CranberryBlissBarTray-HomepageWebsiteStripe-US"
+            alt="The Cranberry Bliss Bar Tray"
+            class="img-fluid w-100"
+          />
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 3: The holidays just got a new album (Screenshot 2 Bottom) -->
+    <div class="container-fluid py-5 px-0 mb-4" style="background-color: #006241;">
+      <div class="row g-0 align-items-center">
+        <div class="col-md-6">
+          <img
+            src="https://cloudassets.starbucks.com/is/image/sbuxcorp/001_HolidayBlend-HomepageWebsiteStripe-IMG-8"
+            alt="Holiday Blend 2026 Album"
+            class="img-fluid w-100"
+          />
+        </div>
+        <div class="col-md-6 text-center px-4 py-5" style="color: #ffffff;">
+          <h2 class="fw-bold display-6 mb-3">
+            The holidays just got a new<br />album
+          </h2>
+          <p class="fs-4 mx-auto mb-4" style="max-width: 440px; line-height: 1.5;">
+            The Starbucks® <em>Holiday Blend</em> album is here, with festive new recordings from established and rising artists, plus one original track.
+          </p>
+          <a
+            href="#"
+            class="btn bg-white rounded-pill px-4 py-2 fw-semibold"
+            style="color: #006241;"
+          >
+            Listen now
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 4: To say "I'm thankful for you" (Screenshot 1 Top) -->
+    <div class="container-fluid py-5 px-0 mb-4" style="background-color: #006241;">
+      <div class="row g-0 align-items-center">
+        <div class="col-md-6 text-center px-4 py-5" style="color: #ffffff;">
+          <h2 class="fw-bold display-6 mb-3">
+            To say “I’m thankful for<br />you”
+          </h2>
+          <p class="fs-4 mx-auto mb-4" style="max-width: 440px; line-height: 1.5;">
+            Treat friends and family to a gift they’ll enjoy all the way into the holidays.
+          </p>
+          <a
+            href="#"
+            class="btn bg-white rounded-pill px-4 py-2 fw-semibold"
+            style="color: #006241;"
+          >
+            Send an eGift now
+          </a>
+        </div>
+        <div class="col-md-6">
+          <img
+            src="https://cloudassets.starbucks.com/is/image/sbuxcorp/002_ThanksgivingeGift-HomepageWebsiteStripe-IMG"
+            alt="Happy Thanksgiving eGift Card"
+            class="img-fluid w-100"
+          />
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 5: Holiday gifting made easy with Starbucks Shop (Screenshot 1 Bottom) -->
+    <div class="container-fluid py-5 px-0 mb-4" style="background-color: #006241;">
+      <div class="row g-0 align-items-center">
+        <div class="col-md-6">
+          <img
+            src="https://cloudassets.starbucks.com/is/image/sbuxcorp/FY27-Starbucks-Shop-Web-Stripe-MOCK-102926"
+            alt="Starbucks Bearista Merch"
+            class="img-fluid w-100"
+          />
+        </div>
+        <div class="col-md-6 text-center px-4 py-5" style="color: #ffffff;">
+          <h2 class="fw-bold display-6 mb-3">
+            Holiday gifting made easy<br />with Starbucks® Shop
+          </h2>
+          <p class="fs-4 mx-auto mb-4" style="max-width: 460px; line-height: 1.5;">
+            Discover a selection of coffee, drinkware and apparel—including the cutest Bearista™ merch—in our online retail store. Plus, exclusive offerings you won't find anywhere else.
+          </p>
+          <a
+            href="#"
+            class="btn rounded-pill px-4 py-2 fw-semibold text-white"
+            style="border: 1.5px solid #ffffff;"
+          >
+            Shop now
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <footer class="bg-white border-top pt-4 pb-5">
+      <div class="container">
+
+        <!-- Accordion Links -->
+        <div class="accordion accordion-flush border-bottom" id="footerAcc">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed fw-semibold bg-white text-dark shadow-none px-0" type="button" data-bs-toggle="collapse" data-bs-target="#f1">About Us</button>
+            </h2>
+            <div id="f1" class="accordion-collapse collapse" data-bs-parent="#footerAcc">
+              <div class="accordion-body px-0 pt-0">
+                <ul class="list-unstyled d-grid gap-2 mb-0">
+                  <li><a href="#" class="text-decoration-none text-secondary">Our Company</a></li>
+                  <li><a href="#" class="text-decoration-none text-secondary">Our Coffee</a></li>
+                  <li><a href="#" class="text-decoration-none text-secondary">Stories and News</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed fw-semibold bg-white text-dark shadow-none px-0" type="button" data-bs-toggle="collapse" data-bs-target="#f2">Careers</button>
+            </h2>
+            <div id="f2" class="accordion-collapse collapse" data-bs-parent="#footerAcc">
+              <div class="accordion-body px-0 pt-0">
+                <ul class="list-unstyled d-grid gap-2 mb-0">
+                  <li><a href="#" class="text-decoration-none text-secondary">Culture and Values</a></li>
+                  <li><a href="#" class="text-decoration-none text-secondary">College Achievement Plan</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed fw-semibold bg-white text-dark shadow-none px-0" type="button" data-bs-toggle="collapse" data-bs-target="#f3">Social Impact</button>
+            </h2>
+            <div id="f3" class="accordion-collapse collapse" data-bs-parent="#footerAcc">
+              <div class="accordion-body px-0 pt-0">
+                <ul class="list-unstyled d-grid gap-2 mb-0">
+                  <li><a href="#" class="text-decoration-none text-secondary">Communities</a></li>
+                  <li><a href="#" class="text-decoration-none text-secondary">Sustainability</a></li>
+                  <li><a href="#" class="text-decoration-none text-secondary">Sustainability</a></li>
+                  <li><a href="#" class="text-decoration-none text-secondary">Environmental and Social Impact Reporting</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed fw-semibold bg-white text-dark shadow-none px-0" type="button" data-bs-toggle="collapse" data-bs-target="#f4">For Business Partners</button>
+            </h2>
+            <div id="f4" class="accordion-collapse collapse" data-bs-parent="#footerAcc">
+              <div class="accordion-body px-0 pt-0">
+                <ul class="list-unstyled d-grid gap-2 mb-0">
+                  <li><a href="#" class="text-decoration-none text-secondary">Landlord Support Center</a></li>
+                  <li><a href="#" class="text-decoration-none text-secondary">Suppliers</a></li>
+                  <li><a href="#" class="text-decoration-none text-secondary">Corporate Gift Card Sales</a></li>
+                  <li><a href="#" class="text-decoration-none text-secondary">Office and Foodservice Coffee</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed fw-semibold bg-white text-dark shadow-none px-0" type="button" data-bs-toggle="collapse" data-bs-target="#f5">Order and Pick Up</button>
+            </h2>
+            <div id="f5" class="accordion-collapse collapse" data-bs-parent="#footerAcc">
+              <div class="accordion-body px-0 pt-0">
+                <ul class="list-unstyled d-grid gap-2 mb-0">
+                  <li><a href="#" class="text-decoration-none text-secondary">Order on the App</a></li>
+                  <li><a href="#" class="text-decoration-none text-secondary">Order on the Web</a></li>
+                  <li><a href="#" class="text-decoration-none text-secondary">Delivery</a></li>
+                  <li><a href="#" class="text-decoration-none text-secondary">Order and Pick Up Options</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Social Media Icons -->
+        <div class="d-flex gap-3 my-4">
+          <a href="#" class="btn btn-dark rounded-circle d-inline-flex align-items-center justify-content-center" style="width: 34px; height: 34px;" aria-label="Spotify">
+            <i class="bi bi-spotify"></i>
+          </a>
+          <a href="#" class="btn btn-dark rounded-circle d-inline-flex align-items-center justify-content-center" style="width: 34px; height: 34px;" aria-label="Facebook">
+            <i class="bi bi-facebook"></i>
+          </a>
+          <a href="#" class="btn btn-dark rounded-circle d-inline-flex align-items-center justify-content-center" style="width: 34px; height: 34px;" aria-label="Pinterest">
+            <i class="bi bi-pinterest"></i>
+          </a>
+          <a href="#" class="btn btn-dark rounded-circle d-inline-flex align-items-center justify-content-center" style="width: 34px; height: 34px;" aria-label="Instagram">
+            <i class="bi bi-instagram"></i>
+          </a>
+          <a href="#" class="btn btn-dark rounded-circle d-inline-flex align-items-center justify-content-center" style="width: 34px; height: 34px;" aria-label="YouTube">
+            <i class="bi bi-youtube"></i>
+          </a>
+          <a href="#" class="btn btn-dark rounded-circle d-inline-flex align-items-center justify-content-center" style="width: 34px; height: 34px;" aria-label="X">
+            <i class="bi bi-twitter-x"></i>
+          </a>
+        </div>
+
+        <!-- Legal & Privacy Links -->
+        <ul class="list-unstyled d-flex flex-column gap-3 mb-4 small">
+          <li><a href="#" class="text-decoration-none text-dark">Privacy Notice</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Consumer Health Privacy Notice</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Terms of Use</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Do Not Share My Personal Information</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">CA Supply Chain Act</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Accessibility</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Cookie Preferences</a></li>
+        </ul>
+
+        <!-- Copyright -->
+        <p class="text-secondary small mb-0">
+          © 2026 Starbucks Coffee Company. All rights reserved.
+        </p>
+
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
